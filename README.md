@@ -1,2 +1,1 @@
-# en-tekin-s-
-kazan sistemleri
+https://randomisim.netlify.app
